@@ -54,7 +54,7 @@ export default function Home() {
       </header>
 
       <section className="hero" aria-labelledby="hero-title">
-        <div className="hero-copy"><p className="eyebrow">GTEC HOLDINGS / SAGA</p><h1 id="hero-title"><span>人と企業 そして地域の</span><br /><span>未来をつなぐ</span></h1><p className="hero-lead">グループの力をひとつに<br />地域に必要とされる企業を目指して</p><a className="text-link" href="#about">私たちについて <span>↘</span></a></div>
+        <div className="hero-copy"><p className="eyebrow">GTEC HOLDINGS / SAGA</p><h1 id="hero-title"><span>人と企業</span><span>そして地域の</span><span>未来をつなぐ</span></h1><div className="hero-footer"><p className="hero-lead">グループの力をひとつに<br />地域に必要とされる企業を目指して</p><a className="text-link" href="#about"><span>私たちについて</span><i aria-hidden="true">↘</i></a></div></div>
         <Placeholder label="建物・街並みのメイン写真" className="hero-visual" /><p className="hero-number">01</p>
       </section>
 
@@ -68,7 +68,7 @@ export default function Home() {
 
       <section className="management"><Placeholder label="建物管理・改修の写真" className="management-image" /><div className="management-copy"><p>05 / BUILDING MANAGEMENT</p><h2>建物を<br />より良い場所へ</h2><div className="accent-line" /><p>建物の維持・管理を通して 利用する人が快適に過ごせる環境づくりに取り組んでいます</p><small>外観・設備・内装などの改修事例は 今後Instagramでもご紹介します</small></div></section>
 
-      <section id="instagram" className="instagram-section"><div className="instagram-head"><div><p>06 / INSTAGRAM</p><h2>日々の取り組みを<br />Instagramで</h2></div><a href="#" aria-label="Instagram（URL準備中）">Instagramを見る <Arrow /></a></div><div className="instagram-grid">{["物件・入居者募集", "建物管理・改修", "グループ企業情報"].map((item, i) => <div className="insta-item" key={item}><Placeholder label={item} /><span>0{i + 1}</span></div>)}</div><p className="todo-note">※ Instagram URL・投稿画像は公開前に差し替えます</p></section>
+      <section id="instagram" className="instagram-section"><div className="instagram-head"><div><p>06 / INSTAGRAM</p><h2>日々の取り組みを<br />Instagramで</h2></div><span className="instagram-link" aria-disabled="true">Instagramを見る <Arrow /></span></div><div className="instagram-grid">{["物件・入居者募集", "建物管理・改修", "グループ企業情報"].map((item, i) => <div className="insta-item" key={item}><Placeholder label={item} /><span>0{i + 1}</span></div>)}</div><p className="todo-note">※ Instagram URL・投稿画像は公開前に差し替えます</p></section>
 
       <section className="message-section"><Placeholder label="地域・街並みの写真" className="message-image" /><div className="message-overlay"><p>OUR MESSAGE</p><h2>地域とともに<br />次の未来へ</h2><p>グループ企業の力を活かしながら<br />地域社会に必要とされる企業を目指します</p><Link href="/company">会社情報を見る <span>→</span></Link></div></section>
 
